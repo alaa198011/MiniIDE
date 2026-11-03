@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "miniide"
+dynamic = ["version"]
+description = "A small cross-platform IDE for C, C++ and Python using GCC/G++, built with Qt (PySide6)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["ide", "gcc", "g++", "c", "cpp", "python", "qt", "pyside6"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: X11 Applications :: Qt",
+    "Environment :: Win32 (MS Windows)",
+    "Intended Audience :: Developers",
+    "Operating System :: POSIX :: Linux",
+    "Operating System :: Microsoft :: Windows",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development",
+]
+dependencies = ["PySide6-Essentials>=6.5"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.gui-scripts]
+miniide = "miniide.__main__:main"
+
+[tool.setuptools.dynamic]
+version = { attr = "miniide.__version__" }
+
+[tool.setuptools.packages.find]
+include = ["miniide*"]
+
+[tool.setuptools.package-data]
+miniide = ["resources/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>MiniIDE - braces and play</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1e2a5a"/>
+      <stop offset="1" stop-color="#0b1130"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#bg)"/>
+  <g fill="none" stroke="#2dd4bf" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M44 26 C32 26 32 34 32 44 L32 54 C32 60 28 62 22 64 C28 66 32 68 32 74 L32 84 C32 94 32 102 44 102"/>
+    <path d="M84 26 C96 26 96 34 96 44 L96 54 C96 60 100 62 106 64 C100 66 96 68 96 74 L96 84 C96 94 96 102 84 102"/>
+  </g>
+  <path d="M54 46 L54 82 L83 64 Z" fill="#fbbf24" stroke="#fbbf24" stroke-width="6" stroke-linejoin="round"/>
+</svg>

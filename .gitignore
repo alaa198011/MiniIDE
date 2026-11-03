@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+.venv/
+venv/
+.pytest_cache/
+
+# Output of the IDE itself (compiled programs go to <source folder>/build/)
+build/
+compile_commands.json
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,56 @@
+name: Bug report
+description: Something does not work as expected
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! The two fastest ways to help us fix it: paste the **diagnostic info**
+        (*Help > Copy Diagnostic Info* in MiniIDE) and tell us exactly what you did.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead? Screenshots are welcome.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open the project ...
+        2. Press F9 ...
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostic
+    attributes:
+      label: Diagnostic info
+      description: Paste the result of *Help > Copy Diagnostic Info*.
+      render: text
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options: [Windows 11, Windows 10, Linux, macOS, Other]
+    validations:
+      required: true
+  - type: input
+    id: compiler
+    attributes:
+      label: Compiler
+      description: For example "MSYS2 UCRT64 gcc 15.1" or "Ubuntu 24.04 gcc 13.3".
+  - type: input
+    id: path
+    attributes:
+      label: Does the project / file path contain spaces or non-English characters?
+      description: Please give an example of the folder name if it does.
+  - type: textarea
+    id: log
+    attributes:
+      label: Relevant log lines
+      description: From *Help > Open Log Folder* > `miniide.log` (run with `MINIIDE_LOG_LEVEL=DEBUG` for more detail).
+      render: text

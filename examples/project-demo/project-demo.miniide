@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "name": "Shapes",
+  "sources": ["src/**/*.cpp", "src/**/*.c"],
+  "include_dirs": ["include"],
+  "libraries": ["m"],
+  "output_name": "shapes",
+  "run": { "args": ["3", "4"] },
+  "configurations": {
+    "Debug": {
+      "flags": ["-g", "-O0"],
+      "c_flags": ["-Wall", "-Wextra"],
+      "cpp_flags": ["-std=c++17", "-Wall", "-Wextra"]
+    },
+    "Release": {
+      "flags": ["-O2"],
+      "defines": ["NDEBUG"],
+      "c_flags": ["-Wall"],
+      "cpp_flags": ["-std=c++17", "-Wall"]
+    }
+  },
+  "default_configuration": "Debug"
+}
